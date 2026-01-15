@@ -19,22 +19,30 @@ The final web app allows users to:
 ## 🧱 Project Structure
 
 disaster_response_pipeline_project/
-│
-├── app/
-│   ├── run.py                 # Flask application
-│   └── templates/             # HTML templates (master.html, go.html)
-│
-├── data/
-│   ├── process_data.py        # ETL pipeline
-│   ├── disaster_messages.csv
-│   ├── disaster_categories.csv
-│   └── DisasterResponse.db    # SQLite database
-│
-├── models/
-│   ├── train_classifier.py    # ML training pipeline
-│   └── classifier.pkl         # Trained model
-│
-└── README.md
+
+app/
+    
+    run.py                 # Flask application
+    
+    templates/             # HTML templates (master.html, go.html)
+
+data/
+
+    process_data.py        # ETL pipeline
+
+    disaster_messages.csv
+
+    disaster_categories.csv
+
+    DisasterResponse.db    # SQLite database
+
+models/
+
+    train_classifier.py    # ML training pipeline
+
+    classifier.pkl         # Trained model
+
+README.md
 
 ---
 
